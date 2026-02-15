@@ -115,6 +115,15 @@ This allows the tool to automatically set the Date property in Notion.
 - Duplicate filenames in the processed folder are handled by adding timestamps
 - The tool runs continuously until stopped with Ctrl+C
 
+You will need a local .env file. Example structure below:
+```
+OPENAI_API_KEY={key}
+NOTION_API_KEY={key}
+NOTION_DATABASE_ID={id}
+INBOX_PATH={path}
+PROCESSED_PATH={path}
+```
+
 ## License
 
 MIT
